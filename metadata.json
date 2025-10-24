@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Studio",
+  "description": "An application to combine and edit product photos with custom backgrounds using Gemini. Upload a product image, provide a background (or generate one with a prompt), and describe your edits to create stunning visuals.",
+  "requestFramePermissions": []
+}
